@@ -1,0 +1,117 @@
+.workspace {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+}
+
+.workspace__panel {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.workspace__panel--list {
+  width: 300px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.workspace__panel--editor {
+  flex: 1;
+  background: var(--cream);
+}
+
+.workspace__list-header {
+  padding: 20px 16px 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.workspace__list-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.workspace__title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.workspace__count {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  background: var(--fog-2);
+  color: var(--text-3);
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+
+.workspace__actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.workspace__archive-btn {
+  font-size: 0.78rem;
+  padding: 6px 10px;
+  gap: 4px;
+}
+
+.workspace__archive-btn.active {
+  background: var(--ink);
+  color: var(--cream);
+  border-color: var(--ink);
+}
+
+.workspace__new-btn {
+  font-size: 0.8rem;
+  padding: 6px 12px;
+}
+
+/* Empty editor state */
+.workspace__empty-editor {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.workspace__empty-editor-inner {
+  text-align: center;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.workspace__empty-star {
+  font-size: 2.5rem;
+  color: var(--border-2);
+}
+
+.workspace__empty-editor-inner h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--text-3);
+}
+
+.workspace__empty-editor-inner p {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.workspace__empty-editor-inner .btn {
+  margin-top: 8px;
+}
