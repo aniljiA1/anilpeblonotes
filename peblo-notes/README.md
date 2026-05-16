@@ -4,6 +4,10 @@ A full-stack notes application with AI-powered summaries, smart search, public s
 
 ---
 
+# Deploy:
+Live: https://anilpeblonotes.vercel.app
+Backend: https://anilpeblonotes-1.onrender.com/api/health
+
 ## Tech Stack
 
 | Layer | Technology |
